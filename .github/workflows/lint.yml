@@ -19,6 +19,9 @@ jobs:
     # This step will installl the linting tool
       - name: install linter
         run: pip install ruff
+    # This step will run the the linting process of checking the syntax etc
+      - name: Check the files for linting
+        run: ruff check .
 
 
      
